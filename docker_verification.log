@@ -1,0 +1,11 @@
+BAT samples: 722; FSM transitions: 5
+Last BAT: t=72.130825 s, E_trap=6.63946331 Wh, E_native=6.64002991 Wh
+RMSE=0.00506038 Wh; MAE=0.00486264 Wh; max_abs=0.00684029 Wh (same simulated battery source)
+{'initial_Wh': 36.63, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': 29.99053669, 'final_energy_state': 'RESERVE_OK', 'first_below_reserve_s': None, 'phase_at_first_below_reserve': None, 'first_exhausted_s': None}
+{'initial_Wh': 15.0, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': 8.36053669, 'final_energy_state': 'RESERVE_OK', 'first_below_reserve_s': None, 'phase_at_first_below_reserve': None, 'first_exhausted_s': None}
+{'initial_Wh': 14.0, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': 7.36053669, 'final_energy_state': 'RESERVE_OK', 'first_below_reserve_s': None, 'phase_at_first_below_reserve': None, 'first_exhausted_s': None}
+{'initial_Wh': 13.9, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': 7.26053669, 'final_energy_state': 'RESERVE_LOW', 'first_below_reserve_s': 69.630992, 'phase_at_first_below_reserve': 'LANDING', 'first_exhausted_s': None}
+{'initial_Wh': 10.0, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': 3.36053669, 'final_energy_state': 'RESERVE_LOW', 'first_below_reserve_s': 30.330885, 'phase_at_first_below_reserve': 'FLIGHT', 'first_exhausted_s': None}
+{'initial_Wh': 7.326, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': 0.68653669, 'final_energy_state': 'RESERVE_LOW', 'first_below_reserve_s': 3.730696, 'phase_at_first_below_reserve': 'ARMED', 'first_exhausted_s': None}
+{'initial_Wh': 5.0, 'last_BAT_s': 72.130825, 'final_consumed_Wh': 6.63946331, 'final_remaining_Wh': -1.63946331, 'final_energy_state': 'EXHAUSTED', 'first_below_reserve_s': 0.031343, 'phase_at_first_below_reserve': 'IDLE', 'first_exhausted_s': 53.430808}
+PASS: 6 classifier checks, recorded FSM sequence and 7 terminal-state checks
